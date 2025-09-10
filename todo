@@ -1,0 +1,123 @@
+Learn the Fundamentals First Before you even touch fancy automation tools, make sure you actually understand the stuff you’ll be automating. That means:
+
+Linux basics (file system, processes, permissions, services)
+
+Networking (IP, DNS, HTTP/S, ports, routing, NAT, firewalls)
+
+System administration (users, groups, package management, logs)
+
+Bash scripting for automating simple tasks
+
+Basic Python scripting (log parsing, API calls, automation scripts)
+
+If you can’t explain what happens when you curl a URL or why a service isn’t starting, you’ll struggle later.
+
+2. Version Control and CI/CD Are Core Skills Every DevOps pipeline starts with Git. Learn branching, merging, pull requests, and resolving conflicts.
+
+Then move into CI/CD (Continuous Integration/Continuous Deployment). Popular tools:
+
+Jenkins
+
+GitLab CI
+
+GitHub Actions
+
+CircleCI
+
+You don’t just need to “click a deploy button” — understand pipeline stages, automated testing, build artifacts, and how to roll back if something breaks.
+
+3. Containers and Orchestration Containers are a big part of DevOps. Start with Docker:
+
+Build images with Dockerfiles
+
+Use volumes and networks
+
+Work with multi-container apps via Docker Compose
+
+Once you’re solid there, learn Kubernetes (K8s). Don’t rush this — it’s a lot. Focus on:
+
+Pods, deployments, services
+
+ConfigMaps and secrets
+
+Scaling and rolling updates
+
+Ingress and service discovery
+
+You’ll also want to understand managed K8s services like AWS EKS, Azure AKS, or GCP GKE.
+
+4. Cloud Skills Are Non-Negotiable Pick one cloud provider to start: AWS, Azure, or GCP. AWS is the most common, but it’s fine to choose based on job market in your area.
+
+Learn:
+
+Compute (EC2)
+
+Networking (VPC, subnets, security groups)
+
+Storage (S3, EBS)
+
+IAM (roles, policies, least privilege)
+
+Then, learn how to deploy containers or Kubernetes clusters in the cloud.
+
+5. Infrastructure as Code (IaC) This is how you make cloud resources repeatable and version-controlled. Terraform is the most popular and works with all major clouds.
+
+Learn how to:
+
+Define infrastructure in .tf files
+
+Use variables and modules
+
+Apply and destroy infrastructure safely
+
+Store state securely
+
+6. Monitoring, Logging, and Alerting If you build and deploy something but can’t see when it’s failing, you’re not doing DevOps.
+
+Get hands-on with:
+
+Prometheus + Grafana for metrics
+
+ELK stack (Elasticsearch, Logstash, Kibana) for logging
+
+Cloud-native tools like AWS CloudWatch or GCP Stackdriver
+
+7. Security (DevSecOps Basics) Security is now a core part of DevOps, not an afterthought. Learn to:
+
+Scan code for vulnerabilities (Snyk, Trivy)
+
+Manage secrets (Vault, AWS Secrets Manager)
+
+Secure Docker images
+
+Apply IAM best practices
+
+8. Build Real Projects Don’t just follow tutorials. Build something end-to-end, like:
+
+A microservice app with Docker
+
+CI/CD pipeline → Docker → Kubernetes → Cloud deployment
+
+Terraform for infra provisioning
+
+Monitoring + logging setup
+
+Push everything to GitHub with a README that explains your setup.
+
+9. Network With the Community Join DevOps communities:
+
+Reddit (r/devops, r/kubernetes, r/aws)
+
+CNCF Slack channels
+
+DevOps Discord servers
+
+Local meetups or conferences
+
+Ask questions, share your progress, and help others.
+
+10. Stay Consistent & Keep Learning DevOps tools evolve fast. Even once you land a job, you’ll keep learning. Read blogs, watch KubeCon talks, experiment in your home lab.
+
+If you start from zero and commit a few hours per week, you could be job-ready in 6–8 months. The key is not to try and master everything at once — build layer by layer, and make sure each new tool you learn connects to something you already understand.
+
+If you want a well-structured course & resource suggestions to follow this roadmap step-by-step, DM me and I’ll share what worked for me and others breaking into DevOps.
